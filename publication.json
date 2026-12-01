@@ -12,7 +12,7 @@
     "metadataSource": "starhermit.txt",
     "createdAt": "2026-08-17T16:41:42.143747+00:00",
     "coverArtSource": "manifest",
-    "coverArtUpdatedAt": "2026-11-28T15:50:03.75918+00:00",
+    "coverArtUpdatedAt": "2026-12-01T22:12:26.647044+00:00",
     "submittedByUserId": "2712e04e-461b-4d23-81ae-e40b429128a8",
     "submittedByUsername": "starhermit",
     "hosting": {
@@ -22,9 +22,9 @@
       "pinnedCommitSha": null,
       "deployedCommitSha": null,
       "deployError": null,
-      "deployedAt": "2026-11-28T15:50:03.749723+00:00",
+      "deployedAt": "2026-12-01T22:12:26.636909+00:00",
       "externalLaunchUrl": null,
-      "engineVersion": "1.53.0",
+      "engineVersion": "1.55.0",
       "deployWarning": null
     },
     "description": "Arrange characters and props across dollhouse rooms to create and save your own open-ended stories.",
@@ -36,19 +36,19 @@
     "links": [],
     "isDisabled": false
   },
-  "publishedAt": "2026-11-28T15:50:03.979Z",
-  "sourceCommit": "966f61f48ac9863427c880108f18ed080784aaf4",
-  "bytesReceived": 2635177,
-  "archiveSha256": "5cb269cc7a1d2bc93a5b7ca7867313c94a323177669898657a1fd7a03987d764",
+  "publishedAt": "2026-12-01T22:12:26.744Z",
+  "sourceCommit": "5bd2425444c3e6114c460544cac0d8881159c52d",
+  "bytesReceived": 2634224,
+  "archiveSha256": "bc910297cdf23182f7ed1622cf1feab81fb1b1a26b20acc2e2da623819f1dab1",
   "indexSha256": "cb723498382b41ad27d509ec8b651d476cf69370c3d2425b50175ecd536c526b",
   "result": {
     "clientPublished": true,
     "serverImageLoaded": false,
     "imageDigest": null,
-    "bytesReceived": 2635177,
+    "bytesReceived": 2634224,
     "mode": "replace",
     "filesRemoved": 0,
-    "engineVersion": "1.53.0",
+    "engineVersion": "1.55.0",
     "deployWarning": null
   },
   "liveVerification": {
